@@ -17,7 +17,7 @@ My collection of resources about the PKM field: tools, books, courses, articles,
 
 **Anyone:** [open the PKM Library](https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.02+Content/Personal+Knowledge+Management+Library+%28PKM+Library%29). You don't need to log in.
 
-**Bought it before, or got it with a bundle or with Knowii:** thank you! Everything you bought is here now, at the same link. You don't need Gumroad or an invite for it.
+**Bought it before, or got it with a bundle or with Knowii:** thank you! What you bought is at the same link, apart from dead links, dead tools and some people who weren't linked to anything. You don't need Gumroad or an invite for it.
 
 Problem with the link? Write to sebastien@developassion.be.
 
