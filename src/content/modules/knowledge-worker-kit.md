@@ -27,11 +27,11 @@ A guide, growing since 2024, on becoming and staying a top-tier knowledge worker
 12. Personal organization
 13. Work
 
-It also bundles the Obsidian Starter Kit, the Starter Course, the PKM Library and every workshop recording. If you bought KWK, you own all of those. Check your library.
+It also bundles the Obsidian Starter Kit, the Starter Course and every workshop recording. If you bought KWK, you own all of those. Check your library. The [PKM Library](https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.02+Content/Personal+Knowledge+Management+Library+%28PKM+Library%29) comes along too. It's free for everyone, so you don't need Gumroad for that one.
 
 ## Where to find it
 
-**Bought on Gumroad or the store:** [your Gumroad library](https://gumroad.com/library). The guide and every bonus (vault, course, library, recordings) sit next to each other in the library. The guide itself is on my notes site: [Knowledge Worker Kit - Overview](https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.04+Creations/Products/Knowledge+Worker+Kit/Knowledge+Worker+Kit+-+00+Overview).
+**Bought on Gumroad or the store:** [your Gumroad library](https://gumroad.com/library). The guide and every bonus (vault, course, recordings) sit next to each other in the library. The guide itself is on my notes site: [Knowledge Worker Kit - Overview](https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.04+Creations/Products/Knowledge+Worker+Kit/Knowledge+Worker+Kit+-+00+Overview).
 
 **Knowii member:** the [Knowledge Worker Kit space](https://www.knowii.net/c/knowledge-worker-kit) has a 'Where to find the guide' lesson (Knowledge Master on the yearly or two-year plan, or Master since before 16 November 2026). KWK buyers are invited to Knowii too (Explorer level plus the KWK spaces); the paid event archives need a Builder or Master tier. Knowii members get their invites from me personally, within 24 to 48 hours of subscribing. Nothing yet? Write to sebastien@developassion.be.
 

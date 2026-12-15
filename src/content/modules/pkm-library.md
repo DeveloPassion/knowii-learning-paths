@@ -3,31 +3,36 @@ title: "PKM Library"
 product: pkm-library
 kind: library
 time: "Reference; 10 min whenever you need it"
-format: "Notion database, 2,000+ curated resources"
+format: "Free web pages, nearly 2,000 resources"
 storeUrl: https://store.dsebastien.net/product/pkm-library
-summary: "Two thousand plus curated resources on Personal Knowledge Management: tools, books, courses, articles, communities, people. Use it like a library, not like a course."
+access: https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.02+Content/Personal+Knowledge+Management+Library+(PKM+Library)
+summary: "Nearly two thousand resources on Personal Knowledge Management: tools, books, courses, articles, communities, people. Free for everyone. Use it like a library: come with a question."
 ---
 
 ## What it is
 
-A Notion space with everything I collected researching the PKM field: tools compared, books, courses, videos, podcasts, communities, experts, methods. Updated as I find things worth adding.
+My collection of resources about the PKM field: tools, books, courses, articles, videos, podcasts, communities and people. I spent most of 2021 on the research. It used to be a paid Notion space. Now it's free, on my public notes. I add and fix things when I can, without a fixed schedule.
 
 ## Where to find it
 
-**Bought on Gumroad or the store:** [your Gumroad library](https://gumroad.com/library). The Notion link is in the library. Duplicate the space into your own Notion if you want to annotate.
+**Anyone:** [open the PKM Library](https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.02+Content/Personal+Knowledge+Management+Library+%28PKM+Library%29). You don't need to log in.
 
-**Knowledge Master member (yearly or two-year plan, or Master since before 16 November 2026):** the link comes with your welcome email. Lost it? sebastien@developassion.be. Knowii members get their invites from me personally, within 24 to 48 hours of subscribing. Nothing yet? Write to sebastien@developassion.be.
+**Bought it before, or got it with a bundle or with Knowii:** thank you! Everything you bought is here now, at the same link. You don't need Gumroad or an invite for it.
+
+Problem with the link? Write to sebastien@developassion.be.
 
 ## Do this first
 
 Nothing, honestly. Bookmark it. The library is the answer to a question, and you don't have the question yet.
 
+New to PKM? Then you do have one. Go to the "Where to start" section and read one article.
+
 ## Then
 
 Come back when you hit one of these:
 
-- "Is there a tool that does X?" Check the tools database before installing the first thing Google suggests.
-- "What should I read next about Y?" Books and articles are tagged by topic.
+- "Is there a tool that does X?" Check the tools before installing the first thing Google suggests. They're grouped by use.
+- "What should I read next about Y?" Articles are grouped by topic and sorted by level. Books are grouped by subject.
 - "Who else thinks about this?" People and communities.
 
 ## Skip it if

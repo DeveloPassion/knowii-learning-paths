@@ -3,7 +3,7 @@ purchase: "Knowledge Worker Kit (Gumroad)"
 products: [knowledge-worker-kit, obsidian-starter-kit, obsidian-starter-course, pkm-library, journaling-deep-dive, personal-organization-101, clarity-101, ai-master-prompt, model-context-protocol]
 storeUrl: https://www.store.dsebastien.net/product/knowledge-worker-kit
 order: 5
-intro: "The Knowledge Worker Kit comes with more bonuses than most people notice: the Obsidian Starter Kit, the Starter Course, the PKM Library and all five workshops. Check your Gumroad library. Then follow this order."
+intro: "The Knowledge Worker Kit comes with more bonuses than most people notice: the Obsidian Starter Kit, the Starter Course and all five workshops. Check your Gumroad library. Then follow this order. The PKM Library at the end is free for everyone, so you don't need Gumroad for that one."
 phases:
   - title: "Home base"
     when: "Weeks 1 to 2"
