@@ -1,13 +1,15 @@
 // Cross-checks paths/modules against the store-website product data (when available locally).
 // Usage: STORE=$WKS/store-website bun scripts/validate.ts
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
+import { homedir } from 'node:os';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { parse } from 'yaml';
 
-const root = new URL('..', import.meta.url).pathname;
+const root = fileURLToPath(new URL('..', import.meta.url));
 const modDir = join(root, 'src/content/modules');
 const pathDir = join(root, 'src/content/paths');
-const store = process.env.STORE ?? join(process.env.WKS ?? `${process.env.HOME}/wks`, 'store-website');
+const store = process.env.STORE ?? join(process.env.WKS ?? join(homedir(), 'wks'), 'store-website');
 const prodDir = join(store, 'src/data/products');
 
 const modules = new Set(readdirSync(modDir).filter((f) => f.endsWith('.md')).map((f) => f.replace(/\.md$/, '')));
