@@ -3,7 +3,7 @@ purchase: "Knowii community, Explorer tier"
 products: [knowii-community, knowledge-system-checklist, beginners-guide-obsidian]
 storeUrl: https://www.store.dsebastien.net/product/knowii-community
 order: 4
-intro: "Explorer is the low-commitment way in: the community, the knowledge base, the checklist, the Obsidian guide, the PKM tools database. Enough to build a real system if you use the people around you."
+intro: "Explorer is the low-commitment way in: the community, the knowledge base, the checklist, the Obsidian guide, the PKM Library vault. Enough to build a real system if you use the people around you."
 phases:
   - title: "Show up"
     when: "Day 1"
