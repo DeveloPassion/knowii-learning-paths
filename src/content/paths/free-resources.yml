@@ -1,6 +1,6 @@
 title: "Free resources"
-purchase: "Beginner's Guide to Obsidian, the Knowledge Management System Checklist, the Obsidian Search Cheat Sheet and/or the Complete Guide to Obsidian Automation"
-products: [beginners-guide-obsidian, knowledge-system-checklist, obsidian-search-cheat-sheet, obsidian-automation-guide]
+purchase: "Beginner's Guide to Obsidian, the Knowledge Management System Checklist, the Obsidian Search Cheat Sheet, the AI Ready Starter and/or the Complete Guide to Obsidian Automation"
+products: [beginners-guide-obsidian, knowledge-system-checklist, obsidian-search-cheat-sheet, ai-ready-starter, obsidian-automation-guide]
 order: 40
 intro: "You grabbed the free stuff. Good. Here's how to get the most out of it in about an hour, and what to do after."
 phases:
@@ -20,6 +20,7 @@ phases:
   - title: "Later, once the vault runs"
     when: "Month 2+"
     steps:
+      - module: ai-ready-starter
       - module: obsidian-automation-guide
         note: "Part I now, the rest when you have a recurring chore to kill. Automating too early is the classic mistake."
 next: >-
