@@ -14,7 +14,7 @@ Two hours and twenty minutes of me walking through Obsidian and the Starter Kit:
 
 ## Where to find it
 
-**Bought on Gumroad or the store:** [your Gumroad library](https://gumroad.com/library). OSK Premium and Everything Knowledge Bundle buyers: same library, separate product. With the Knowledge Worker Kit, the course is NOT in your Gumroad library: it's in the Knowii space described just below.
+**Bought on Gumroad or the store:** [your Gumroad library](https://gumroad.com/library). OSK Premium and Everything Knowledge Bundle buyers: same library, separate product. With the Knowledge Worker Kit, look in the Knowii space described just below; it's also in your library if you bought before May 2026 and added it at checkout.
 
 **Everyone who owns it, whichever way:** you're invited to Knowii, and the [Obsidian Starter Course space](https://www.knowii.net/c/obsidian-starter-course) has the same videos with progress tracking. Nicer than a folder of files; watch them there, and ask questions as comments directly under the lesson they're about. Knowledge Master on the yearly or two-year plan has it unlocked already, and so do Builder and Master members who joined before 16 November 2026.
 

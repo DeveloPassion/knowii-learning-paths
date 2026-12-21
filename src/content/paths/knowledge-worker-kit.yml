@@ -3,15 +3,15 @@ purchase: "Knowledge Worker Kit (Gumroad)"
 products: [knowledge-worker-kit, obsidian-starter-kit, obsidian-starter-course, pkm-library, journaling-deep-dive, personal-organization-101, clarity-101, ai-master-prompt, model-context-protocol]
 storeUrl: https://www.store.dsebastien.net/product/knowledge-worker-kit
 order: 5
-intro: "The Knowledge Worker Kit comes with more bonuses than most people notice: the Obsidian Starter Kit, the Starter Course and all five workshops. The Starter Kit and the Starter Course are NOT in your Gumroad library; they live in Knowii, and I send you the invite myself. The workshop recordings are on the Knowledge Worker Kit page in your Gumroad library. The PKM Library at the end is free for everyone. Then follow this order."
+intro: "The Knowledge Worker Kit comes with more bonuses than most people notice: the Obsidian Starter Kit, the Starter Course and all five workshops. Look for the Starter Kit and the Starter Course in Knowii; I send you the invite myself. Bought the kit before May 2026 and added them at checkout? They're in your Gumroad library too. The workshop recordings are on the Knowledge Worker Kit page in your Gumroad library. The PKM Library at the end is free for everyone. Then follow this order."
 phases:
   - title: "Home base"
     when: "Weeks 1 to 2"
     steps:
       - module: obsidian-starter-kit
-        note: "With the Knowledge Worker Kit, it's in the Obsidian Starter Kit space in Knowii, not in your Gumroad library."
+        note: "With the Knowledge Worker Kit, look in the Obsidian Starter Kit space in Knowii."
       - module: obsidian-starter-course
-        note: "With the Knowledge Worker Kit, it's in the Obsidian Starter Course space in Knowii, not in your Gumroad library."
+        note: "With the Knowledge Worker Kit, look in the Obsidian Starter Course space in Knowii."
       - module: obsidian-automation-guide
         optional: true
         note: "Free. Part I now; the rest once the vault has run for a month."
