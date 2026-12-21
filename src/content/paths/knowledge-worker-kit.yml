@@ -3,13 +3,15 @@ purchase: "Knowledge Worker Kit (Gumroad)"
 products: [knowledge-worker-kit, obsidian-starter-kit, obsidian-starter-course, pkm-library, journaling-deep-dive, personal-organization-101, clarity-101, ai-master-prompt, model-context-protocol]
 storeUrl: https://www.store.dsebastien.net/product/knowledge-worker-kit
 order: 5
-intro: "The Knowledge Worker Kit comes with more bonuses than most people notice: the Obsidian Starter Kit, the Starter Course and all five workshops. Check your Gumroad library. Then follow this order. The PKM Library at the end is free for everyone, so you don't need Gumroad for that one."
+intro: "The Knowledge Worker Kit comes with more bonuses than most people notice: the Obsidian Starter Kit, the Starter Course and all five workshops. The Starter Kit and the Starter Course are NOT in your Gumroad library; they live in Knowii, and I send you the invite myself. The workshop recordings are on the Knowledge Worker Kit page in your Gumroad library. The PKM Library at the end is free for everyone. Then follow this order."
 phases:
   - title: "Home base"
     when: "Weeks 1 to 2"
     steps:
       - module: obsidian-starter-kit
+        note: "With the Knowledge Worker Kit, it's in the Obsidian Starter Kit space in Knowii, not in your Gumroad library."
       - module: obsidian-starter-course
+        note: "With the Knowledge Worker Kit, it's in the Obsidian Starter Course space in Knowii, not in your Gumroad library."
       - module: obsidian-automation-guide
         optional: true
         note: "Free. Part I now; the rest once the vault has run for a month."
@@ -34,4 +36,4 @@ phases:
     steps:
       - module: pkm-library
 next: >-
-  Missing from your bundle: the 10-hour <a href="https://www.store.dsebastien.net/product/knowledge-management-for-beginners">Knowledge Management for Beginners</a> course and the <a href="https://www.store.dsebastien.net/product/ai-ghostwriter-guide">Ghostwriter guide</a>. Both are in <a href="https://www.store.dsebastien.net/product/knowii-community">Knowledge Master</a>, along with the community.
+  Missing from your kit: the 10-hour <a href="https://www.store.dsebastien.net/product/knowledge-management-for-beginners">Knowledge Management for Beginners</a> course and the <a href="https://www.store.dsebastien.net/product/ai-ghostwriter-guide">Ghostwriter guide</a>. Both come with <a href="https://www.store.dsebastien.net/product/knowii-community">Knowledge Master</a> on the yearly or two-year plan, along with the community.

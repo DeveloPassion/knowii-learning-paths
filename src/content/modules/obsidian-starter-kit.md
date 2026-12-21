@@ -17,6 +17,8 @@ A ready-made Obsidian vault with the organization system, 40+ templates that fil
 
 **Bought on Gumroad or the store:** [your Gumroad library](https://gumroad.com/library). Download the vault zip. The user guide is inside the vault and also public on my notes site: [Obsidian Starter Kit - User Guide](https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.04+Creations/Products/Obsidian+Starter+Kit/Obsidian+Starter+Kit+-+User+Guide). Product site: [obsidianstarterkit.com](https://obsidianstarterkit.com).
 
+**Got it with the Knowledge Worker Kit:** look in the [Obsidian Starter Kit space](https://www.knowii.net/c/obsidian-starter-kit) in Knowii, lesson 'User Guide and Downloads'. That copy is NOT in your Gumroad library. I send the Knowii invite myself after your purchase.
+
 **Knowii member:** the [Obsidian Starter Kit space](https://www.knowii.net/c/obsidian-starter-kit) has one lesson, 'User Guide and Downloads'. Everything is behind that link. Questions go in the OSK Discussions space next to it. Knowii members get their invites from me personally, within 24 to 48 hours of subscribing. Nothing yet? Write to sebastien@developassion.be.
 
 ## Where to ask questions
