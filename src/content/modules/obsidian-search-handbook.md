@@ -2,7 +2,7 @@
 title: "The Obsidian Search Handbook"
 product: obsidian-search-handbook
 kind: book
-time: "254 pages; a chapter a day for two weeks, then 30 days of makeover"
+time: "About 250 pages; a chapter a day for two weeks, then 30 days of makeover"
 format: "Ebook (PDF + EPUB); Complete edition adds the Findability Starter Pack and 6 worksheets"
 storeUrl: https://www.store.dsebastien.net/product/obsidian-search-handbook
 summary: "How to find any note you already wrote: note design first, then built-in search, navigation, plugins, the terminal and AI search. Exercises in every chapter."
