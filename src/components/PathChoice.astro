@@ -1,0 +1,25 @@
+---
+// One address for a product with several paths (the Gumroad receipts link to it).
+import Base from '../layouts/Base.astro';
+import { getEntry } from 'astro:content';
+interface Props { title: string; question: string; ids: string[] }
+const { title, question, ids } = Astro.props;
+const paths = await Promise.all(ids.map(async (id) => {
+  const p = await getEntry('paths', id);
+  if (!p) throw new Error(`Choice ${title}: unknown path ${id}`);
+  return p;
+}));
+---
+<Base title={title} description={question}>
+  <h1 class="text-4xl font-extrabold leading-tight md:text-5xl">{title}</h1>
+  <p class="mt-4 text-lg muted">{question}</p>
+  <div class="mt-8 space-y-4">
+    {paths.map((p) => (
+      <a class="card block" href={`/paths/${p.id}`}>
+        <h2 class="text-xl font-bold">{p.data.title}</h2>
+        <p class="mt-2 text-white/85">{p.data.intro}</p>
+      </a>
+    ))}
+  </div>
+  <p class="mt-6 text-sm muted rich">Not sure? <a href="/help">Help</a>.</p>
+</Base>
